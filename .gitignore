@@ -1,0 +1,23 @@
+# Maven
+target/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Maven wrapper (keep the jar)
+!.mvn/wrapper/maven-wrapper.jar
+
+# Environment and secrets
+.env
+*.properties.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
